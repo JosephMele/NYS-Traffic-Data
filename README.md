@@ -83,9 +83,9 @@ Take the total violations under each day of the week and separate the per age vi
   ## Question 1:
   Traffic violations for men above 18 peak at 23 years old.
   ## Question 2:
-  The likiehood of certain traffic violations vary by gender and area, but not by much.
+  The likelihood of certain traffic violations vary by gender and area, but not by much.
   ## Question 3:
-  The average and median ages of individuals receiving traffic violations was fairly consistent through the week. Tuesday had the highest average age, and Sunday had the lowest. The difference between highest and lowest mean ages was relatively small being about 1.48 years. These results suggest that the average age of people receiving traffic violations doesnt change greatly based on the day of the week, although the numbers do vary slightly.
+  The average and median ages of individuals receiving traffic violations was fairly consistent through the week. Tuesday had the highest average age, and Sunday had the lowest. The difference between highest and lowest mean ages was relatively small being about 1.48 years. These results suggest that the average age of people receiving traffic violations doesn't change greatly based on the day of the week, although the numbers do vary slightly.
 
 
 # References
