@@ -14,10 +14,9 @@ Dataset: https://catalog.data.gov/dataset/traffic-tickets-issued-four-year-windo
 1. Does age significantly predict traffic violations among adult male drivers?
    - We expect to find that younger drivers receive more violations than older drivers because of their inexperience.
 
-2. Is there a relationship between gender and traffic violation types across different areas of New York?
-   - We expect to find that men are more prone to aggressive and reckless crimes.
-
-3. How do age and traffic violations correlate across different days of the week?
+2. How does the distribution of traffic violation types differ between male and female drivers in New York City, Long Island, and the rest of New York State?
+   - We expect men and women to receive different mixes of violation types, with men receiving a larger share of aggressive or reckless violations.
+4. How do age and traffic violations correlate across different days of the week?
    - We expect to see that Friday has the highest count of people going out at night and for the peak age to lean towards young adults during the weekend as well.
 
 Potential Benefits: Answering these questions based on the dataset could help find traffic patterns that could help enforcement policies in NYS.
