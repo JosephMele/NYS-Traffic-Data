@@ -1,97 +1,97 @@
+# NYS-Traffic-Data
+## Team Traffic | Joseph Mele, Daniel Antunes, Jason Haimovici
+
+This is a repository for the ENGR 315 project. It analyzes New York State traffic ticket data.
+
 ## Project Files
 - [Project Proposal](Project%20Proposal.pdf)
 - [Presentation](NYS%20Traffic%20Presentation.pptx)
 - [Source Code](Data%20Analysis/)
 - [Data](Data/)
 
-# NYS-Traffic-Data
-## Team Traffic | Joseph Mele, Daniel Antunes, Jason Haimovici
-
-This is a repository for the ENGR315 Project. It focuses on analyzing NYS Traffic Data.
-
 # Motivation
-- This repository is used to analyze New York State traffic violations by driver age, gender, location, and day of the week. The goal is to organize and analyze traffic-ticket records to identify differences across groups and times, and communicate the findings using Python through statistical methods and visualizations.
+This repository is used to analyze New York State traffic violations by driver age, gender, location, and day of the week. The goal is to organize and analyze traffic ticket records to identify differences across groups and times, and to communicate the findings in Python through statistical methods and visualizations.
 
-Dataset: https://catalog.data.gov/dataset/traffic-tickets-issued-four-year-window?from_hint=eyJxIjoiTmV3IHlvcmsgdHJhZmZpYyJ9
-- Issued from NYS DMV 
+**Dataset:** [Traffic Tickets Issued: Four Year Window (Data.gov)](https://catalog.data.gov/dataset/traffic-tickets-issued-four-year-window)
+- Issued by the NYS DMV
 - Relevant columns are age, gender, violation code/description, violation date, location or jurisdiction, and vehicle registration state, subject to availability and completeness in the downloaded dataset.
 
 # Research Questions
-1. Does age significantly predict traffic violations among adult male drivers?
-   - We expect to find that younger drivers receive more violations than older drivers because of their inexperience.
-
-2. How does the distribution of traffic violation types differ between male and female drivers in New York City, Long Island, and the rest of New York State?
+1. **Does age significantly predict traffic violations among adult male drivers?**
+   - We expect younger drivers to receive more violations than older drivers because of their inexperience.
+2. **How does the distribution of traffic violation types differ between male and female drivers in New York City, Long Island, and the rest of New York State?**
    - We expect men and women to receive different mixes of violation types, with men receiving a larger share of aggressive or reckless violations.
-4. How do age and traffic violations correlate across different days of the week?
-   - We expect to see that Friday has the highest count of people going out at night and for the peak age to lean towards young adults during the weekend as well.
+3. **How do age and traffic violations correlate across different days of the week?**
+   - We expect Friday to have the highest count, since more people go out at night, and the peak age to lean toward young adults on the weekend.
 
-Potential Benefits: Answering these questions based on the dataset could help find traffic patterns that could help enforcement policies in NYS.
+**Potential benefits:** Answering these questions could reveal traffic patterns that help inform enforcement policies in NYS.
 
 # Introduction
-NYS receives an uncountable amount of traffic data each day, well at least not by hand. By using Python, we can clean and analyze all of NYS's traffic records to create a meaningful dataset that can help us answer questions.
+NYS records far more traffic data each day than anyone could process by hand. Using Python, we can clean and analyze NYS traffic records to build a meaningful dataset that helps answer our research questions.
 
 # Implementation Details: Methods, Metrics, Tools, and Plots
-The tools we will be using to implement and prepare out data are Python, pandas, NumPy, Matplotlib, and SciPy. Loading the data consists of:
-  - Load the dataset into python using pandas to create a data frame of our csv file
-  - Determine which columns are relevant to the question being asked
-  
-  # Question 1
-  
-  ## Method
-Filter the dataset to include only male drivers 18 or older. Group age ranges and count the violations within each group
-  ## Metrics
-    - Number of recorded violations by age
-    - Percentage of the male-adult ticket sample in each age group
-    - Group age differences and fitted trend/model statistics, including a p-value where appropriate
-  ## Tools
-    Pandas, NumPy, Matplotlib
-  ## Plot
-    Bar chart of violation counts by age range
-    
-  # Question 2
-  
-  ## Method
-Filter the violations based on both gender and traffic violations. Plot the count of each violation over 500 for each gender and then filter by jurisdiction
-  ## Metrics
-    - Violation counts by gender, category, and jurisdiction
-    - Percentage distribution of violation types within each gender and location
-    - Chi-square
-  ## Tools
-    Pandas, NumPy, Matplotlib
-  ## Plot
-    Stacked bar charts for violation types by gender
-    
-  # Question 3
-  
-  ## Method
-Take the total violations under each day of the week and separate the per age violation count under each day. The table should show a row for each age present and the number of counts at that age per each day of the week.
-  ## Metrics
-    - Number of violations by weekday and age group
-    - Percentage of each day's violations in each age group
-    - Mean or median age by weekday
-    - Weekday-versus-weekend differences and relevant statistics
-  ## Tools
-  Pandas, NumPy, Matplotlib
-  ## Plot
-  Multi-line chart of ticket counts by age for each weekday
+The tools used to prepare and analyze the data are Python, pandas, NumPy, Matplotlib, and SciPy. Loading the data consists of:
+- Loading the CSV file into a pandas DataFrame
+- Selecting the columns relevant to the question being asked
+
+## Question 1
+**Method:** Filter the dataset to include only male drivers 18 or older. Group ages into ranges and count the violations within each group.
+
+**Metrics:**
+- Number of recorded violations by age
+- Percentage of the adult male ticket sample in each age group
+- Differences between age groups and fitted trend/model statistics, including a p-value where appropriate
+
+**Tools:** pandas, NumPy, Matplotlib
+
+**Plot:** Bar chart of violation counts by age range
+
+## Question 2
+**Method:** Filter the violations by gender and violation type. Plot the count of each violation type with more than 500 occurrences for each gender, then break the results down by jurisdiction.
+
+**Metrics:**
+- Violation counts by gender, category, and jurisdiction
+- Percentage distribution of violation types within each gender and location
+- Chi-square test of independence and Cramér's V
+
+**Tools:** pandas, NumPy, Matplotlib, SciPy
+
+**Plot:** Stacked bar charts of violation types by gender
+
+## Question 3
+**Method:** Total the violations for each day of the week and split each day's total by driver age. The resulting table has a row for each age and a column for each day of the week.
+
+**Metrics:**
+- Number of violations by weekday and age group
+- Percentage of each day's violations in each age group
+- Mean and median age by weekday
+- Weekday-versus-weekend differences and relevant statistics
+
+**Tools:** pandas, NumPy, Matplotlib
+
+**Plot:** Multi-line chart of ticket counts by age for each weekday
 
 # Results
-  ## Question 1:
-  The dataset was trimmed to only include violations of males between the ages of 18 and 100. A Gamma distribution was fitted over a histogram of the data and the two modes were compared. The mode of the data was 23, and the mode of the gamma distribution was roughly 25, meaning the age of violation shares a correlation with total violations for males over the age of 18.
-  ## Question 2:
-  The chi-squared test showed a statiscally signifcant relationship  (p<0.001) between gender and violation type throughout New York, but the relationship is weak (Cramer's V = 0.14). There is definetely a difference between male and female drivers, but small enough to be ignored. Women were more likely to speed and use their phones while driving, while men were more likely to have tinted windows and be unlicensed. The type of violate changed more by area than by gender, an example being there were much more traffic violations in New York City than anywhere else.
-  ## Question 3:
-  The dataset was filtered to only include violations of adults (18->100).  The violations were organized by age and day of the week, creating a table that shows the # of violations for each age on each day. The mean age ranged from 35.89 to 37.37 years. Tuesday had the highest mean age at 37.37 and Sunday had the lowest at 35.89. The median age ranged from 33 to 35 years, Tuesday and Wednesday both having a median of 35 years and Saturday and Sunday having a median of 33 years.
+## Question 1
+The dataset was trimmed to include only violations by males between the ages of 18 and 100. A gamma distribution was fitted over a histogram of the data, and the two modes were compared. The mode of the data was 23, and the mode of the fitted gamma distribution was roughly 25. Violations are concentrated among young adult men and decline with age after the peak.
 
+## Question 2
+The chi-square test showed a statistically significant relationship (p < 0.001) between gender and violation type across New York, but the relationship is weak (Cramér's V = 0.14). Male and female drivers do differ, but the practical size of the difference is small. Women were more likely to be ticketed for speeding and phone use while driving, while men were more likely to be ticketed for tinted windows and driving unlicensed. Violation patterns changed more by area than by gender; for example, New York City had far more traffic violations than any other area.
+
+## Question 3
+The dataset was filtered to include only adults (ages 18 to 100). Violations were organized by age and day of the week, creating a table of the number of violations for each age on each day.
+- The mean age ranged from 35.89 to 37.37 years. Tuesday had the highest mean age (37.37) and Sunday the lowest (35.89).
+- The median age ranged from 33 to 35 years. Tuesday and Wednesday both had a median of 35 years, and Saturday and Sunday both had a median of 33 years.
 
 # Conclusions
-  ## Question 1:
-  Traffic violations for men above 18 peak at 23 years old.
-  ## Question 2:
-  The likelihood of certain traffic violations vary by gender and area, but not by much.
-  ## Question 3:
-  The average and median ages of individuals receiving traffic violations was fairly consistent through the week. Tuesday had the highest average age, and Sunday had the lowest. The difference between highest and lowest mean ages was relatively small being about 1.48 years. These results suggest that the average age of people receiving traffic violations doesn't change greatly based on the day of the week, although the numbers do vary slightly.
+## Question 1
+Traffic violations for men over 18 peak at about 23 years old.
 
+## Question 2
+The likelihood of certain traffic violations varies by gender and area, but the gender effect is small.
+
+## Question 3
+The mean and median ages of drivers receiving traffic violations were fairly consistent through the week. Tuesday had the highest mean age and Sunday the lowest, a difference of only about 1.48 years. Drivers ticketed on weekends skew slightly younger, but overall the age of people receiving violations does not change much by day of the week.
 
 # References
-Data.gov — Traffic Tickets Issued: Four Year Window.
+- New York State Department of Motor Vehicles. *Traffic Tickets Issued: Four Year Window.* Data.gov. https://catalog.data.gov/dataset/traffic-tickets-issued-four-year-window
