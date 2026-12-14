@@ -1,5 +1,0 @@
-{
-    "editor.inlineSuggest.enabled": true,
-    "editor.inlineSuggest.edits.showCollapsed": true,
-    "python-envs.defaultEnvManager": "ms-python.python:venv"
-}
