@@ -78,21 +78,41 @@ The tools used to prepare and analyze the data are Python, pandas, NumPy, Matplo
 # Results
 ## Question 1
 The dataset was trimmed to include only violations by males between the ages of 18 and 100. A gamma distribution was fitted over a histogram of the data, and the two modes were compared. The mode of the data was 23, and the mode of the fitted gamma distribution was roughly 25. Violations are concentrated among young adult men and decline with age after the peak.
+
 <figure>
   <img width="795" height="597" alt="image" src="https://github.com/user-attachments/assets/3ba9a457-3b85-4fa7-961a-c2d87e526fbf" />
- alt="">
   <figcaption>Figure 1: Resultant Distribution for Men above 18 and fitted model (Red).</figcaption>
 </figure>
+
+<figure>
+<img width="486" height="65" alt="image" src="https://github.com/user-attachments/assets/00e73e23-4092-4865-8077-1b5f8d4c92d6" />
+  <figcaption>Figure 2: Comparison Between True Distribution and Model.</figcaption>
 
 
 ## Question 2
 The chi-square test showed a statistically significant relationship (p < 0.001) between gender and violation type across New York, but the relationship is weak (Cramér's V = 0.14). Male and female drivers do differ, but the practical size of the difference is small. Women were more likely to be ticketed for speeding and phone use while driving, while men were more likely to be ticketed for tinted windows and driving unlicensed. Violation patterns changed more by area than by gender; for example, New York City had far more traffic violations than any other area.
+
+<figure>
+<img width="1917" height="1115" alt="image" src="https://github.com/user-attachments/assets/d5b6b9ca-5d9f-4481-82de-235544d38304" />
+  <figcaption>Figure 3: Bar Chart showing Make up of Violation Types Separated Based on Gender and Jurisdiction.</figcaption>
+
+<figure>
+<img width="506" height="86" alt="image" src="https://github.com/user-attachments/assets/6ef76b4c-63cb-4aab-aaad-bf894db7de9b" />
+  <figcaption>Figure 4: Chi-squared and Cramer's V for each Jurisdiction and all of NY.</figcaption>
 
 ## Question 3
 The dataset was filtered to include only adults (ages 18 to 100). Violations were organized by age and day of the week, creating a table of the number of violations for each age on each day.
 - The mean age ranged from 35.89 to 37.37 years. Tuesday had the highest mean age (37.37) and Sunday the lowest (35.89).
 - The median age ranged from 33 to 35 years. Tuesday and Wednesday both had a median of 35 years, and Saturday and Sunday both had a median of 33 years.
 
+<figure>
+<img width="1496" height="877" alt="image" src="https://github.com/user-attachments/assets/58dfd018-efbd-4498-adb6-624d4f42f111" />
+  <figcaption>Figure 5: Overlaid Distribution of Violation Ages Throughout the Week.</figcaption>
+   
+<figure>
+<img width="360" height="527" alt="image" src="https://github.com/user-attachments/assets/da2e29e2-fab8-4232-bd98-e1d59ce4dcea" />
+  <figcaption>Figure 6: Table of Mean and Median Violation Ages for each Day of the Week</figcaption>
+   
 # Conclusions
 ## Question 1
 Traffic violations for men over 18 peak at about 25 years old. The distribution is maximum at the youngest and steadily declines with age, this is likely due to the relative lack of very old male drivers and also the general tendencies of younger drivers.
