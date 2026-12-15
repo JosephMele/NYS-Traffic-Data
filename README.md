@@ -86,7 +86,8 @@ The dataset was trimmed to include only violations by males between the ages of 
 
 <figure>
 <img width="486" height="65" alt="image" src="https://github.com/user-attachments/assets/00e73e23-4092-4865-8077-1b5f8d4c92d6" />
-  <figcaption>Figure 2: Comparison Between True Distribution and Model.</figcaption>
+
+<figcaption>Figure 2: Comparison Between True Distribution and Model.</figcaption>
 
 
 ## Question 2
@@ -94,7 +95,8 @@ The chi-square test showed a statistically significant relationship (p < 0.001) 
 
 <figure>
 <img width="1917" height="1115" alt="image" src="https://github.com/user-attachments/assets/d5b6b9ca-5d9f-4481-82de-235544d38304" />
-  <figcaption>Figure 3: Bar Chart showing Make up of Violation Types Separated Based on Gender and Jurisdiction.</figcaption>
+
+<figcaption>Figure 3: Bar Chart showing Make up of Violation Types Separated Based on Gender and Jurisdiction.</figcaption>
 
 <figure>
 <img width="506" height="86" alt="image" src="https://github.com/user-attachments/assets/6ef76b4c-63cb-4aab-aaad-bf894db7de9b" />
@@ -107,7 +109,8 @@ The dataset was filtered to include only adults (ages 18 to 100). Violations wer
 
 <figure>
 <img width="1496" height="877" alt="image" src="https://github.com/user-attachments/assets/58dfd018-efbd-4498-adb6-624d4f42f111" />
-  <figcaption>Figure 5: Overlaid Distribution of Violation Ages Throughout the Week.</figcaption>
+
+<figcaption>Figure 5: Overlaid Distribution of Violation Ages Throughout the Week.</figcaption>
    
 <figure>
 <img width="360" height="527" alt="image" src="https://github.com/user-attachments/assets/da2e29e2-fab8-4232-bd98-e1d59ce4dcea" />
