@@ -78,7 +78,11 @@ The tools used to prepare and analyze the data are Python, pandas, NumPy, Matplo
 # Results
 ## Question 1
 The dataset was trimmed to include only violations by males between the ages of 18 and 100. A gamma distribution was fitted over a histogram of the data, and the two modes were compared. The mode of the data was 23, and the mode of the fitted gamma distribution was roughly 25. Violations are concentrated among young adult men and decline with age after the peak.
-<img width="1000" height="750" alt="image" src="https://github.com/user-attachments/assets/4aa74111-aa41-4740-ae03-b5b9ba5e6592" />
+<figure>
+  <img width="795" height="597" alt="image" src="https://github.com/user-attachments/assets/3ba9a457-3b85-4fa7-961a-c2d87e526fbf" />
+ alt="">
+  <figcaption>Figure 1: Resultant Distribution for Men above 18 and fitted model (Red).</figcaption>
+</figure>
 
 
 ## Question 2
