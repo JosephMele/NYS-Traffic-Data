@@ -33,6 +33,8 @@ NYS records far more traffic data each day than anyone could process by hand. Us
 The tools used to prepare and analyze the data are Python, pandas, NumPy, Matplotlib, and SciPy. Loading the data consists of:
 - Loading the CSV file into a pandas DataFrame
 - Selecting the columns relevant to the question being asked
+- Fit a curve over the distribution of violations
+- Find the mode of the distribution of violations
 
 ## Question 1
 **Method:** Filter the dataset to include only male drivers 18 or older. Group ages into ranges and count the violations within each group.
