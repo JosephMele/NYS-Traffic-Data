@@ -35,9 +35,11 @@ The tools used to prepare and analyze the data are Python, pandas, NumPy, Matplo
 - Selecting the columns relevant to the question being asked
 - Fit a curve over the distribution of violations
 - Find the mode of the distribution of violations
+- Retrieve and plot the proportion of violation in the data set
+- Compute the Chi-square and Cramer's V of various columns in the data set.
 
 ## Question 1
-**Method:** Filter the dataset to include only male drivers 18 or older. Group ages into ranges and count the violations within each group.
+**Method:** Filter the dataset to include only male drivers 18 or older. Group ages into ranges and count the violations within each group. The best way to visualize and confirm the predictability of violations based on age is to fit a model that closely matches the distribution of data. If a model can be found that reaches the same conclusion about the data, it can be used to extrapolate further information.
 
 **Metrics:**
 - Number of recorded violations by age
@@ -46,10 +48,10 @@ The tools used to prepare and analyze the data are Python, pandas, NumPy, Matplo
 
 **Tools:** pandas, NumPy, Matplotlib
 
-**Plot:** Bar chart of violation counts by age range
+**Plot:** Bar chart of violation counts by age range overload with a fitted distribution.
 
 ## Question 2
-**Method:** Filter the violations by gender and violation type. Plot the count of each violation type with more than 500 occurrences for each gender, then break the results down by jurisdiction.
+**Method:** Filter the violations by gender and violation type. Plot the count of each violation type with more than 500 occurrences for each gender, then break the results down by jurisdiction. A good way to verify difference or similarities in traffic behavior is to plot the makeup of violation side by side based on gender, collecting multiple plots over jurisdiction illustrate how the relationship changes. Tests such as Chi-square and Cramer's V allow for the association between gender, jurisdiction, and traffic violations to be tested.
 
 **Metrics:**
 - Violation counts by gender, category, and jurisdiction
@@ -61,7 +63,7 @@ The tools used to prepare and analyze the data are Python, pandas, NumPy, Matplo
 **Plot:** Stacked bar charts of violation types by gender
 
 ## Question 3
-**Method:** Total the violations for each day of the week and split each day's total by driver age. The resulting table has a row for each age and a column for each day of the week.
+**Method:** Total the violations for each day of the week and split each day's total by driver age. The resulting table has a row for each age and a column for each day of the week. It is expected that a population and age groups behave differently depending on the day of the week. Verifying this is simple, track the distribution of ages and overlay the graphs for each day of the week. By doing this, it is possible to see shifts in the median ages and quantity over the week.
 
 **Metrics:**
 - Number of violations by weekday and age group
@@ -76,6 +78,8 @@ The tools used to prepare and analyze the data are Python, pandas, NumPy, Matplo
 # Results
 ## Question 1
 The dataset was trimmed to include only violations by males between the ages of 18 and 100. A gamma distribution was fitted over a histogram of the data, and the two modes were compared. The mode of the data was 23, and the mode of the fitted gamma distribution was roughly 25. Violations are concentrated among young adult men and decline with age after the peak.
+<img width="1000" height="750" alt="image" src="https://github.com/user-attachments/assets/4aa74111-aa41-4740-ae03-b5b9ba5e6592" />
+
 
 ## Question 2
 The chi-square test showed a statistically significant relationship (p < 0.001) between gender and violation type across New York, but the relationship is weak (Cramér's V = 0.14). Male and female drivers do differ, but the practical size of the difference is small. Women were more likely to be ticketed for speeding and phone use while driving, while men were more likely to be ticketed for tinted windows and driving unlicensed. Violation patterns changed more by area than by gender; for example, New York City had far more traffic violations than any other area.
